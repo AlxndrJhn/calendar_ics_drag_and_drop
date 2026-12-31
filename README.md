@@ -6,6 +6,8 @@
 
 An unofficial add-on for the [Nextcloud Calendar](https://github.com/nextcloud/calendar) app. Drag an `.ics` file onto Calendar to add its events.
 
+You no longer need this app once Calendar has this feature, requested in [nextcloud/calendar#27](https://github.com/nextcloud/calendar/issues/27).
+
 ## Install
 
 You need Nextcloud 32 to 35 with the Calendar app.
